@@ -8,6 +8,7 @@ base 6-12h, EdP 15-20%. Calibration 733147-791137.
 
 import os
 
+# Separate-turn revision: build sequence is the mechanism.
 RECIPE = (
     "Layering Order: Midnight Coffee Vanilla, one small spray bottle from a 100g whole-gram batch, built base-first.\n"
     "Step 1 BASE in the bottle: vanilla absolute 5g, coffee absolute 2g, patchouli oil 1g, cedarwood oil 1g; strip must read warm vanilla-coffee at 30 minutes.\n"
